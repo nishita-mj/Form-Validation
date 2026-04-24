@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #5f2c82, #9b2d5d);
+}
+
+.wrapper {
+  width: 380px;
+}
+
+.card {
+  padding: 35px 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+h2 {
+  color: white;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.field {
+  margin-bottom: 18px;
+  position: relative;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.field input::placeholder {
+  color: #777;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #f1f1f1;
+}
+
+.error {
+  font-size: 11px;
+  color: #fff;
+  margin-top: 4px;
+  text-align: left;
+  text-shadow: 0 0 5px rgba(255,255,255,0.6);
+}
+
+.field.error input {
+  border: 1px solid #fff;
+}
+
+.password-field {
+  position: relative;
+}
+
+.togglePass {
+  position: absolute;
+  right: 12px;
+  top: 38%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.strength {
+  height: 4px;
+  border-radius: 5px;
+  margin-top: 6px;
+}

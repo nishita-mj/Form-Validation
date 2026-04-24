@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup Form</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="card">
+
+    <form id="form">
+      <h2>Create Account</h2>
+
+      <div class="field">
+        <input type="text" id="name" placeholder="Full Name">
+        <span class="error"></span>
+      </div>
+
+      <div class="field">
+        <input type="email" id="email" placeholder="Email">
+        <span class="error"></span>
+      </div>
+
+      <div class="field password-field">
+        <input type="password" id="password" placeholder="Password">
+        <span class="togglePass">👁</span>
+        <span class="error"></span>
+        <div class="strength"></div>
+      </div>
+
+      <div class="field">
+        <input type="password" id="confirm" placeholder="Confirm Password">
+        <span class="error"></span>
+      </div>
+
+      <button type="submit">Sign Up</button>
+    </form>
+
+  </div>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
